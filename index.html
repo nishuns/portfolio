@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Morgan · Product Designer & Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles/main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="logo" href="#top">Alex Morgan</a>
+      <nav class="site-nav" aria-label="Primary">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="sr-only">Menu</span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+        <ul id="primary-navigation" data-open="false">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Product Designer & Front-end Developer</p>
+          <h1 id="hero-title">Designing thoughtful digital experiences.</h1>
+          <p class="hero__description">
+            I combine design thinking, clean code, and strategic storytelling to build
+            purposeful products for people.
+          </p>
+          <div class="hero__actions">
+            <a class="button" href="#projects">View work</a>
+            <a class="button button--ghost" href="#contact">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero__meta">
+          <div>
+            <span class="meta-label">Experience</span>
+            <span class="meta-value">5+ years</span>
+          </div>
+          <div>
+            <span class="meta-label">Focus</span>
+            <span class="meta-value">SaaS, dashboards, design systems</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="section__header">
+          <p class="section__eyebrow">About</p>
+          <h2 id="about-title">Curiosity-led, outcome-focused.</h2>
+        </div>
+        <div class="section__body section__body--two-column">
+          <p>
+            Hi, I'm Alex — a multidisciplinary maker who thrives at the intersection of
+            design and engineering. I enjoy translating complex problems into intuitive
+            interfaces while ensuring the underlying systems are robust, scalable, and
+            inclusive.
+          </p>
+          <p>
+            When I'm not designing or coding, you'll find me mentoring budding creators,
+            sketching product ideas, or refining my coffee brewing ritual.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="skills" aria-labelledby="skills-title">
+        <div class="section__header">
+          <p class="section__eyebrow">Capabilities</p>
+          <h2 id="skills-title">What I bring to the table.</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Product Strategy</h3>
+            <p>
+              Framing customer needs, aligning teams, and defining roadmaps that blend
+              business goals with human-centered insights.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Experience Design</h3>
+            <p>
+              Creating cohesive journeys, UI systems, and accessibility-conscious interfaces
+              that look as good as they feel.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Front-end Engineering</h3>
+            <p>
+              Building performant, maintainable interfaces with modern tooling and a keen eye
+              for detail.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="section__header">
+          <p class="section__eyebrow">Selected Work</p>
+          <h2 id="projects-title">Projects I loved crafting.</h2>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="project__meta">
+              <p class="project__role">Lead designer & front-end engineer</p>
+              <h3>Pulse Analytics Platform</h3>
+            </div>
+            <p class="project__description">
+              Led the redesign of an analytics dashboard for a health-tech startup, reducing
+              cognitive load and surfacing actionable insights through modular visualization
+              components.
+            </p>
+            <ul class="project__tags">
+              <li>Design systems</li>
+              <li>React</li>
+              <li>Accessibility</li>
+            </ul>
+          </article>
+          <article class="project">
+            <div class="project__meta">
+              <p class="project__role">Product designer</p>
+              <h3>Atlas Knowledge Hub</h3>
+            </div>
+            <p class="project__description">
+              Crafted an adaptive learning platform with dynamic content pathways, resulting
+              in a 30% lift in learner engagement and a cohesive visual language.
+            </p>
+            <ul class="project__tags">
+              <li>UX research</li>
+              <li>Prototyping</li>
+              <li>Design ops</li>
+            </ul>
+          </article>
+          <article class="project">
+            <div class="project__meta">
+              <p class="project__role">Front-end engineer</p>
+              <h3>Northbound Travel Concierge</h3>
+            </div>
+            <p class="project__description">
+              Developed a bespoke concierge experience with personalized itineraries, real-time
+              updates, and an elegant responsive UI.
+            </p>
+            <ul class="project__tags">
+              <li>TypeScript</li>
+              <li>Next.js</li>
+              <li>Design handoff</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="section__header">
+          <p class="section__eyebrow">Contact</p>
+          <h2 id="contact-title">Let's build something meaningful.</h2>
+        </div>
+        <div class="section__body">
+          <p>
+            I'm currently open to freelance collaborations and full-time roles. Drop me a line
+            and let's start a conversation.
+          </p>
+          <a class="button" href="mailto:hello@alexmorgan.design">hello@alexmorgan.design</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Alex Morgan. Crafted with clarity.</p>
+    </footer>
+
+    <script src="/scripts/main.js"></script>
+  </body>
+</html>
